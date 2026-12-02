@@ -1,0 +1,1 @@
+A large-scale campaign used public certificate data to find freshly exposed Node.js servers, then chained an exploit to steal secrets at industrial scale. The playbook matters for anyone running infrastructure that handles proxy traffic, auth tokens, or scraping jobs: visibility, rotation, and fast patching are now table stakes.
