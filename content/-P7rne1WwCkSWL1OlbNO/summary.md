@@ -1,0 +1,1 @@
+The throughline this week is simple: brevity wins when the stakes are high. Whether you are updating leadership, choosing an AI model, or building a security posture for agents, the best systems are the ones that stay clear, constrained, and easy to act on. That is also true in the inbox, where fast, human replies beat sprawling explanations every time.
