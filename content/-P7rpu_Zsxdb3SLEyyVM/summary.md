@@ -1,0 +1,1 @@
+Teams often think the answer to delivery pressure is to push harder, but the real fix is usually a better system. If review, planning, and capacity planning do not line up, speed turns into backlog. The smartest move is to make throughput visible and then decide where the extra capacity should go.
