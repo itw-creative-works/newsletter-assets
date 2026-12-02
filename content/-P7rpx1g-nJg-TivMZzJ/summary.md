@@ -1,0 +1,1 @@
+Web fonts are great until they do not load and your carefully tuned headings suddenly explode in size. You can smooth that out by giving your fallback face its own registered name and targeting it with a different scale, instead of letting the browser guess.
