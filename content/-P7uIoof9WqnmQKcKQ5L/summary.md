@@ -1,0 +1,1 @@
+The fastest way to save time on social media is not another hack. It is building a reusable system for your prompts, brand notes, budgets, and publishing workflow so you stop repeating the same setup work every week. This issue breaks down how to create that system, how to think about spend, and how to choose a tool that fits the way you actually work.
