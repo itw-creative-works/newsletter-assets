@@ -1,0 +1,1 @@
+AI is no longer just a productivity boost for individuals. In many companies, a few small teams are moving dramatically faster than the rest, and the bottleneck has shifted from model capability to organizational coordination. The real challenge now is deciding which work can move with low friction, which needs human review, and how to keep quality from collapsing as speed rises.
