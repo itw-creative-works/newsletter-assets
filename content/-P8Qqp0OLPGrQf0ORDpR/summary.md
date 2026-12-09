@@ -1,0 +1,1 @@
+The fastest way to move a team isn’t always a bigger process. It is often a few tight guardrails, a better review loop, and reusable text that keeps little tasks from turning into recurring work. This issue looks at how teams are cutting merge time, protecting quality, and reducing repetitive effort without adding bureaucracy.
