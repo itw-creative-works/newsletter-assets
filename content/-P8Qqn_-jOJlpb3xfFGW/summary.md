@@ -1,0 +1,1 @@
+Most teams do not need a flashy AI rollout. They need visibility, a simple way to ask questions about real usage, and a few internal tools that make the habit stick. The interesting part is not the model choice, it is the operating system around it.
