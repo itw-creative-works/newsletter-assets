@@ -1,0 +1,1 @@
+The fastest way to lower AI agent spend is not always a bigger model. In practice, teams get better results by giving the model less to read, more targeted tools, and a narrower job to do. That same pattern applies to proxy-heavy workflows: route the right requests to the right layer, and you can save a lot of compute and money.
