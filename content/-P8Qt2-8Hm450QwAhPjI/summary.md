@@ -1,0 +1,1 @@
+If people are using AI tools to find answers, the page behind your QR code needs to do more than look good. Make it easy to crawl, answer the question quickly, and keep the page current so scans turn into action. The same basics that help search engines also help the content behind dynamic QR codes work harder.
