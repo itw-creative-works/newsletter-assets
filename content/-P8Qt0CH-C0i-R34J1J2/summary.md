@@ -1,0 +1,1 @@
+Modern CSS keeps shaving down the amount of code needed for common layout and interaction patterns. This issue focuses on a few practical features that make UI work cleaner, especially when you are styling form states, overlays, and responsive layouts on static sites. The theme is simple: less code, fewer hacks, better maintenance.
