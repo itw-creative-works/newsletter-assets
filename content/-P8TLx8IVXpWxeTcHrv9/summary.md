@@ -1,0 +1,1 @@
+You can now use a local AI model inside a data app to ask questions, inspect records, and even assemble a custom dashboard. The big win is that it all works offline after setup, which makes it a handy option for private class projects, research notes, and messy spreadsheets you want to understand fast.
