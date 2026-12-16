@@ -1,0 +1,1 @@
+AI is pushing more code through the pipeline, which makes the release step more important, not less. The practical answer is to separate deploy from release, use feature flags to keep human control, and make launches reversible, targeted, and measurable.
