@@ -1,0 +1,1 @@
+This week’s theme is not that AI is magical. It is that the useful version is getting very specific: faster workflows, less manual production, and systems that actually do something without three layers of hand-holding. The common thread is simple enough for inbox people to appreciate: if it does not save time or reduce follow-up, it is just expensive noise.
