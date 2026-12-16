@@ -1,0 +1,1 @@
+The strongest customer support systems do not start with perfect assumptions. They improve by collecting real questions, spotting repeated friction, and turning those patterns into clearer answers, smoother handoffs, and better self-serve paths. That same feedback loop can also surface product ideas and conversion wins, not just ticket deflection.
