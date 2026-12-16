@@ -1,0 +1,1 @@
+AI-assisted coding can make junior engineers look productive while quietly slowing their growth. The fix is not to ban tools, but to keep the junior in the driver’s seat so they still practice judgment, debugging, and system thinking.
