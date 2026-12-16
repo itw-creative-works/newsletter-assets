@@ -1,0 +1,1 @@
+Agentic systems are moving from demos to production, and the hard part is no longer getting a convincing answer. The real work is evaluating tool use, isolating execution, and measuring whether agents actually save time without creating new failure modes.
