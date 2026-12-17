@@ -1,0 +1,1 @@
+Not every school or life question gets solved on schedule, and that is normal. This issue is about staying useful while things are still unclear, whether you are picking a major, planning a project, or deciding how much trust to place in an AI tool.
