@@ -1,0 +1,1 @@
+AI is moving from answering prompts to observing workflows, conversations, and systems in real time. That creates real leverage for debugging, coaching, and automation, but it also raises fresh questions about consent, trust, and what gets lost when everything is recorded. The teams that win will treat these tools as instruments, not always-on surveillance.
